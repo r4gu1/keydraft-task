@@ -1,0 +1,190 @@
+.masters-container {
+  padding: 22px 26px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  color: #1f2937;
+}
+
+.masters-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.masters-header h2 {
+  margin: 0;
+  font-size: 20px;
+  color: #111827;
+}
+
+.masters-controls {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.primary-btn {
+  background: #06b6d4;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  /* padding applied by parent main when layout includes navbar */
+  padding: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  color: #1f2937;
+  background: transparent;
+  border: 1px solid #e5e7eb;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.search-wrap input {
+  padding: 8px 10px;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  min-width: 200px;
+}
+
+.masters-table-wrap {
+  background: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(15,23,42,0.06);
+  overflow: auto;
+}
+
+.masters-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 800px;
+}
+
+.masters-table thead th {
+  text-align: left;
+  font-size: 13px;
+  padding: 12px 16px;
+  border-bottom: 1px solid #eef2f7;
+  color: #0ea5b5;
+}
+
+.masters-table tbody td {
+  padding: 12px 16px;
+  border-bottom: 1px solid #f3f4f6;
+  font-size: 14px;
+}
+
+.masters-table tbody td:last-child {
+  width: 160px;
+}
+
+.masters-table tbody tr:hover td {
+  background: #f8fafc;
+}
+
+/* Modal */
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 60;
+}
+
+.modal {
+  width: 860px;
+  max-width: 95%;
+  background: #fff;
+  border-radius: 10px;
+  padding: 18px 20px;
+  box-shadow: 0 10px 30px rgba(2,6,23,0.2);
+}
+
+.branch-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.form-section h4 {
+  margin: 0 0 8px 0;
+  font-size: 15px;
+}
+
+.row {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.row label {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  font-size: 13px;
+}
+
+.row input,
+.branch-form input {
+  padding: 8px 10px;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+}
+
+.form-section label input {
+  margin-top: 6px;
+}
+
+.bank-rows {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.bank-row {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.bank-row input {
+  padding: 8px 10px;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+}
+
+.remove-btn {
+  background: #ef4444;
+  color: white;
+  border: none;
+  padding: 6px 8px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.masters-table .secondary-btn {
+  background: #f3f4f6;
+  color: #111827;
+  border: 1px solid #e5e7eb;
+  padding: 6px 8px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 6px;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .modal { width: 95%; }
+  .row { flex-direction: column; }
+  .masters-table { min-width: 100%; }
+}
